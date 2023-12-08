@@ -1,7 +1,3 @@
-
-
-# Scenarios for broad vs narrow picklist values
-
 ## The more narrow the field the more general the picklist values
 
 In this scenario we are trying to capture information about the availability of watershed shapefiles, so we've made the following field hierarchy:
