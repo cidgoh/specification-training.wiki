@@ -19,7 +19,7 @@ So rather than using the narrow concepts, post-composite concepts (identifiers n
 * `unavailable`
 * `unknown` or `availability unknown`
 
-## The broader the field the narrower and more specific the picklist values
+## The broader the field the narrower the picklist values
 
 In this scenario we are trying to capture information about the availability of watershed shapefiles, so we've made the following field hierarchy:
 
